@@ -44,6 +44,9 @@ vet: ## Run go vet
 lint: ## Run golangci-lint
 	golangci-lint run ./...
 
+staticcheck: ## Run staticcheck
+	$(GOTOOL) staticcheck ./...
+
 fmt: ## Run gofmt
 	gofmt -s -w .
 
